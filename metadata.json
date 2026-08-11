@@ -1,0 +1,6 @@
+{
+  "name": "Reservatório de Dopamina",
+  "description": "Desenvolva Hábitos, Vença Vícios e Melhore sua Performance Mental com Eslen Delanogare",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
