@@ -1,0 +1,249 @@
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-BlackItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-Book.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-BookItalic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-ExtraBoldItalic.ttf') format('truetype');
+  font-weight: 800;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-ExtraLightItalic.ttf') format('truetype');
+  font-weight: 200;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Morganite';
+  src: url('../fonts/Morganite-ThinItalic.ttf') format('truetype');
+  font-weight: 100;
+  font-style: italic;
+}
+
+
+@font-face {
+  font-family: 'Maggies';
+  src: url('../fonts/Maggies.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Webfont: Thunder-BoldHC */@font-face {
+    font-family: 'Thunder';
+    src: url('../fonts/Thunder-BoldHC.woff2') format('woff2'), /* Modern Browsers */
+         url('../fonts/Thunder-BoldHC.otf') format('opentype'); /* Safari, Android, iOS */
+             font-style: normal;
+    font-weight: bold;
+    text-rendering: optimizeLegibility;
+}
+
+/* Webfont: Thunder-BoldLC */@font-face {
+    font-family: 'Thunder';
+    src: url('../fonts/Thunder-BoldLC.woff2') format('woff2'), /* Modern Browsers */
+         url('../fonts/Thunder-BoldLC.otf') format('opentype'); /* Safari, Android, iOS */
+             font-style: normal;
+    font-weight: bold;
+    text-rendering: optimizeLegibility;
+}
+
+/* Webfont: Thunder-HC */@font-face {
+    font-family: 'Thunder';
+    src: url('../fonts/Thunder-HC.woff2') format('woff2'), /* Modern Browsers */
+         url('../fonts/Thunder-HC.otf') format('opentype'); /* Safari, Android, iOS */
+             font-style: normal;
+    font-weight: normal;
+    text-rendering: optimizeLegibility;
+}
+
+/* Webfont: Thunder-LC */@font-face {
+    font-family: 'Thunder';
+    src: url('../fonts/Thunder-LC.woff2') format('woff2'), /* Modern Browsers */
+         url('../fonts/Thunder-LC.otf') format('opentype'); /* Safari, Android, iOS */
+             font-style: normal;
+    font-weight: normal;
+    text-rendering: optimizeLegibility;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Condensed';
+  src: url('../fonts/LibreCaslonCondensed-Bold-BF64eff85ad6d48.otf') format('opentype'),
+       url('../fonts/LibreCaslonCondensed-Bold-BF64eff85c12965.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Condensed';
+  src: url('../fonts/LibreCaslonCondensed-BoldItalic-BF64eff85babc90.otf') format('opentype'),
+       url('../fonts/LibreCaslonCondensed-BoldItalic-BF64eff85c439e8.ttf') format('truetype');
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Condensed';
+  src: url('../fonts/LibreCaslonCondensed-Italic-BF64eff85bb970e.otf') format('opentype'),
+       url('../fonts/LibreCaslonCondensed-Italic-BF64eff85c44a2e.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Condensed';
+  src: url('../fonts/LibreCaslonCondensed-Italicwght-BF64eff85c449b8.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+  font-variation-settings: 'wght' 400;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Condensed';
+  src: url('../fonts/LibreCaslonCondensed-Medium-BF64eff85b8cdef.otf') format('opentype'),
+       url('../fonts/LibreCaslonCondensed-Medium-BF64eff85c2878d.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Condensed';
+  src: url('../fonts/LibreCaslonCondensed-MediumItalic-BF64eff85baa3ad.otf') format('opentype'),
+       url('../fonts/LibreCaslonCondensed-MediumItalic-BF64eff85c562fc.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Condensed';
+  src: url('../fonts/LibreCaslonCondensed-Regular-BF64eff85b0619c.otf') format('opentype'),
+       url('../fonts/LibreCaslonCondensed-Regular-BF64eff85c37e2f.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Condensed';
+  src: url('../fonts/LibreCaslonCondensed-SemiBold-BF64eff85b008fb.otf') format('opentype'),
+       url('../fonts/LibreCaslonCondensed-SemiBold-BF64eff85c2c6ca.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Condensed';
+  src: url('../fonts/LibreCaslonCondensed-SemiBoldItalic-BF64eff85bef87c.otf') format('opentype'),
+       url('../fonts/LibreCaslonCondensed-SemiBoldItalic-BF64eff85c564cc.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Libre Caslon Condensed';
+  src: url('../fonts/LibreCaslonCondensedwght-BF64eff85bcc57d.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-variation-settings: 'wght' 400;
+}
